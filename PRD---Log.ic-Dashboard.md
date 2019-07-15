@@ -10,7 +10,7 @@ The dashboard purpose is to visualize the Key Performance Indicators and other s
 - SIEM data reported summary (P2)
 - Logs processing summary statistics (P2)
 - Custom GSL-based data (P2)
-- Favourites (P2)
+- Favourites and Resent (P2)
 ## Benefits
 - Intrusion Alerts summary: understanding of the open issues and their criticality
 - Notifications: understanding of the environment state and compliance
@@ -28,6 +28,8 @@ The dashboard purpose is to visualize the Key Performance Indicators and other s
 - The dashboard should have auto-refresh to allow async data update (present actual data).
 - Support for multiply form-factors and resolutions
 - Time periods, filters and sorting capabilities
+- Consistency with the portfolio
 
 ## Links / references
 https://www.checkpoint.com/products/public-cloud-security-analytics/#
+https://secure.dome9.com/v2/
