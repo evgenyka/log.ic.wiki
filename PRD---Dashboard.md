@@ -1,4 +1,5 @@
 ## Feature description
+CloudGuard Log.ic allows you to visualize and analyze network activity and traffic into and out of  your cloud environment.  With this, you can **identify traffic from unwanted sources**, or **gaps in network security settings** (which you can then fix using other features of the Dome9 console).
 Log.ic was just launched, but it does not provide any dashboards.
 ### Purpose
 The dashboard purpose is to visualize the Key Performance Indicators and other strategic data from the solution at a glance.
