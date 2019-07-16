@@ -15,8 +15,8 @@ The dashboard purpose is to visualize the Key Performance Indicators and other s
 - Custom GSL-based data (P2)
 - Favourites and Resent (P2)
 - My Work (P2)
-## Benefits
-- Network and account activity top view: understanding of the environment state and compliance , , monitor and analyze user activity for unusual behavior) 
+## Use cases
+- Network and account activity top view: understanding of the environment state and compliance, monitor and analyze user activity for unusual behaviour
 - Alerts summary: understanding of the open issues and their criticality
 - Malicious elements: expedite investigation processes (unwanted traffic, from unknown or suspicious sources)
 - Remediation summary: gaps in cloud security settings or misconfigurations improved via auto-remediation processes (CloudBots, etc.)
